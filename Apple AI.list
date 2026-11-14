@@ -1,0 +1,73 @@
+# NAME: Apple AI
+# 用途: Apple Intelligence / Siri / ChatGPT 扩展 / OpenAI 域名分流
+# 格式: Loon 远程规则集
+# 提示: 在 Loon 的 [Remote Rule] 中为本规则集指定 策略组
+# 提示: 将本规则集放在 Apple 直连规则集之前
+# updated: 2026-11-14
+
+# ===== OpenAI / ChatGPT 核心服务 =====
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+
+# ===== OpenAI 客户端依赖 / 功能开关 / 统计 =====
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN,api.statsig.com
+
+# ===== Siri & Dictation 核心接口 =====
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
+DOMAIN-SUFFIX,seed-siri-apple-com.v.aaplimg.com
+DOMAIN-SUFFIX,nlp.apple.com
+DOMAIN-SUFFIX,prod.dss.apple.com
+
+# ===== Apple Intelligence / PCC / OHTTP Relay =====
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-native-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-carry-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
+
+# ===== iCloud Private Relay / OHTTP 网关鉴权 / CNAME =====
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-boot.icloud.com
+DOMAIN-SUFFIX,mask-canary.icloud.com
+DOMAIN-SUFFIX,mask.apple-dns.net
+DOMAIN-SUFFIX,mask-t.apple-dns.net
+DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
+DOMAIN-SUFFIX,mask-api.fe2.apple-dns.net
+
+# ===== CloudKit / iCloud 网关 / 连通性探测 =====
+DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,probe.icloud.com
+DOMAIN-SUFFIX,api.apple-cloudkit.com
+DOMAIN,p150-acsegateway.icloud.com
+DOMAIN,setup.icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+
+# ===== Apple Intelligence 相关配置 / 内容服务 =====
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,xp.apple.com
+DOMAIN-SUFFIX,mesu.apple.com
+
+# ===== Apple 地区检测 / 定位相关 =====
+# 如出现苹果地图定位漂移，可禁用 wps.apple.com
+DOMAIN,gs-loc-cn.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,wps.apple.com
+
+# ===== Siri 关键词兜底 =====
+DOMAIN-KEYWORD,siri
